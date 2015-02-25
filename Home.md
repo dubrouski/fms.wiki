@@ -1,0 +1,1 @@
+These pages are dedicated to development of FMS system, which is being created to improve facilities management, clients' data administration, contracts handling and other supportive processes.
