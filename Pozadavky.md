@@ -21,4 +21,11 @@ Spravou smluv rozumime:
 3. nastehovani klienta. Pri nastehovani jsou predavany klice a jsou odecteny udaje z mericu spotreby, ktere jsou zapsany do smlouvy.
 4. ukonceni smlouvy. Pri ukonceni smlouvy jsou opet odecteny udaje z mericu, podle kterych se pozdeji prepocitavaji odebrane energie vs. zaplacene zalohy.
 
+#####1. Vytvoreni smlouvy
+
 ###4. Zpracovani plateb
+System umozni evidovat platby prijate od klientu. 
+System umozni rozeslani pripomenuti o blizicim se datu splatnosti (rucne nebo automaticky).
+System umozni napocitavani pokut za platby provedene po datu splatnosti.
+System umozni evidenci vratne kauce.
+etc.
