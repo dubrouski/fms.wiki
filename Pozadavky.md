@@ -1,18 +1,18 @@
 System umozni spravu nemovitosti (domu, bytu, pokoju a jednotlivych ubytovacich mist); spravu smluv o pronajmu a spravu klientu.
 
-##1. Sprava nemovitosti
+###1. Sprava nemovitosti
 Spravou nemovitosti rozumime moznost pridani / editace / smazani domu, bytu, pokoju a ubytovacich mist.
 
 Jednotlive polozky jsou organizovany do hierarchicke struktury (dum->byt->pokoj->misto). Predmetem smlouvy opronajmu muze byt jakakoliv z techto entit (tj. pronajmout lze jak misto ve dvouluzkovem pokoji, tak i cely pokoj nebo byt, pripadne dum). Tyto entity nazveme pronajimatelne jednotky. 
 
 System dale umozni vyhledavani pronajimatelnych jednotek podle ruznych kriterii - napr. vsechny volne na dane adrese, vsechny volne daneho typu, etc.etc.
 
-##2. Sprava klientu
+###2. Sprava klientu
 Spravou klientu rozumime moznost pridani / editace / smazani udaju klienta.
 Pro potreby podepsani smlouvy je nutne evidovat jmeno, prijmeni, adresu trvaleho pobytu, rodne cislo (prip. jiny identifikator i.e. cislo pasu). 
 Pro usnadneni komunikace je nutne ukladat mimo jine kontaktni adresu, kontaktni osobu, preferovany jazyk (pro rozesilani notifikace etc.), emailovou adresu a telefonni cislo (resp. vice kontaktu).
 
-##3. Sprava smluv
+###3. Sprava smluv
 Smlouvou v systemu nazyvame vazbu mezi pronajimatelnou jednotkou a klientem s urcenym datem zacatku a ukonceni.
 
 Spravou smluv rozumime:
