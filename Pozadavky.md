@@ -20,3 +20,5 @@ Spravou smluv rozumime:
 2. podepsani smlouvy - tj. je vytistena a podepsana fyzicka (papirova) smlouva, jejiz podepsani je zaznamenavano v systemu. Podepsani smlouvy je podmineno slozenim vratne kauce;
 3. nastehovani klienta. Pri nastehovani jsou predavany klice a jsou odecteny udaje z mericu spotreby, ktere jsou zapsany do smlouvy.
 4. ukonceni smlouvy. Pri ukonceni smlouvy jsou opet odecteny udaje z mericu, podle kterych se pozdeji prepocitavaji odebrane energie vs. zaplacene zalohy.
+
+###4. Zpracovani plateb
