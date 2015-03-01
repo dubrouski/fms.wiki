@@ -28,8 +28,8 @@ Pod spravu smluv spadaji nasledujici cinnosti:
 4. **ukonceni smlouvy**. Pri ukonceni smlouvy jsou opet odecteny udaje z mericu, podle kterych se pozdeji prepocitavaji odebrane energie vs. zaplacene zalohy. System musi take respektovat vypovedni lhutu uvedenou ve smlouve - tj. operator ma mit moznost do systemu zaznamenat klientovu zadost o ukonceni smlouvy (v tomto pripade pronajimatelnou jednotku povazujeme za volnou od okamziku <podani_zadosti_o_ukonceni> + vypovedni lhuta (napr. 2 mesice).   
 
 ###4. Zpracovani plateb
-System umozni evidovat platby prijate od klientu. Pricemz system umozni zadavani jak v hotovosti prijatych plateb (k dnesnimu dni naprosta vetsina plateb) tak i automaticke zpracovani bezhotovostnich plateb. Pri zadavani platby do systemu (resp. aut. zpracovani cashless plateb) platba je prirazena k urcite smlouve. Pricemz je nutne take umoznit klientovi zaplatit castku prevysujici mesicni najem (napr. vice plateb najednou).     
-System umozni rozeslani pripomenuti o blizicim se datu splatnosti (rucne nebo automaticky).
-System umozni napocitavani pokut za platby provedene po datu splatnosti podle podminek uvedenych v konkretni smlouve.      
-System umozni evidenci vratne kauce.   
+1. System umozni evidovat platby prijate od klientu. Pricemz system umozni zadavani jak v hotovosti prijatych plateb (k dnesnimu dni naprosta vetsina plateb) tak i automaticke zpracovani bezhotovostnich plateb. Pri zadavani platby do systemu (resp. aut. zpracovani cashless plateb) platba je prirazena k urcite smlouve. Pricemz je nutne take umoznit klientovi zaplatit castku prevysujici mesicni najem (napr. vice plateb najednou).     
+2. System umozni rozeslani pripomenuti o blizicim se datu splatnosti (rucne nebo automaticky).   
+3. System umozni napocitavani pokut za platby provedene po datu splatnosti podle podminek uvedenych v konkretni smlouve.       
+4. System umozni evidenci vratne kauce.    
 etc.
