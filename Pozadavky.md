@@ -21,7 +21,7 @@ System musi zabranit duplicitnimu ukladani udaju klientu. To znamena, ze pri vyt
 ###3. Sprava smluv
 Smlouvou v systemu nazyvame vazbu mezi pronajimatelnou jednotkou a klientem s urcenym datem zacatku a ukonceni.     
 
-Pod spravu smluv spadaji nasledujici cinnosti:
+Pod spravu smluv spadaji nasledujici cinnosti:  
 1. **vytvoreni nove smlouvy** - pri vytvoreni smlouva funguje jako rezervace (dokud neni podepsana);  
 2. **podepsani smlouvy** - tj. je vytistena a podepsana fyzicka (papirova) smlouva, jejiz podepsani je zaznamenavano v systemu. Podepsani smlouvy je podmineno slozenim vratne kauce;  
 3. **nastehovani klienta**. Pri nastehovani jsou napr. predavany klice a jsou odecteny udaje z mericu spotreby, ktere jsou zapsany do smlouvy.   
