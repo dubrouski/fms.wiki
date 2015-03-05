@@ -1,5 +1,8 @@
 System umozni spravu nemovitosti (domu, bytu, pokoju a jednotlivych ubytovacich mist); spravu smluv o pronajmu a spravu klientu.  
 
+System musi byt internacionalizovan (minimalne cz & en) s moznosti rychleho zavedeni dalsich jazyku.
+Webove rozhrani systemu umozni zobrazeni na zarizenich ruznych velikosti.
+
 ###1. Sprava nemovitosti
 Spravou nemovitosti rozumime moznost pridani / editace / smazani domu, bytu, pokoju a ubytovacich mist.
 
