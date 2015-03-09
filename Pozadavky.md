@@ -27,6 +27,7 @@ Smlouvou v systemu nazyvame vazbu mezi pronajimatelnou jednotkou a klientem s ur
 Pod spravu smluv spadaji nasledujici cinnosti:  
 1. **vytvoreni nove smlouvy** - pri vytvoreni smlouva funguje jako rezervace (dokud neni podepsana);  
 2. **podepsani smlouvy** - tj. je vytistena a podepsana fyzicka (papirova) smlouva, jejiz podepsani je zaznamenavano v systemu. Podepsani smlouvy je podmineno slozenim vratne kauce;  
+**Pozn.:** system umozni tisk smluv (prip. jinych casto tisknutych dokumentu) z predpripravenych sablon.
 3. **nastehovani klienta**. Pri nastehovani jsou napr. predavany klice a jsou odecteny udaje z mericu spotreby, ktere jsou zapsany do smlouvy.   
 4. **ukonceni smlouvy**. Pri ukonceni smlouvy jsou opet odecteny udaje z mericu, podle kterych se pozdeji prepocitavaji odebrane energie vs. zaplacene zalohy. System musi take respektovat vypovedni lhutu uvedenou ve smlouve - tj. operator ma mit moznost do systemu zaznamenat klientovu zadost o ukonceni smlouvy (v tomto pripade pronajimatelnou jednotku povazujeme za volnou od okamziku <podani_zadosti_o_ukonceni> + vypovedni lhuta (napr. 2 mesice).   
 
