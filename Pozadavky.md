@@ -25,7 +25,11 @@ System musi zabranit duplicitnimu ukladani udaju klientu. To znamena, ze pri vyt
 Smlouvou v systemu nazyvame vazbu mezi pronajimatelnou jednotkou a klientem s urcenym datem zacatku a ukonceni.     
 
 Pod spravu smluv spadaji nasledujici cinnosti:  
+
+
 1. **vytvoreni nove smlouvy** - pri vytvoreni smlouva funguje jako rezervace (dokud neni podepsana);  
+
+
 2. **podepsani smlouvy** - tj. je vytistena a podepsana fyzicka (papirova) smlouva, jejiz podepsani je zaznamenavano v systemu. Podepsani smlouvy je podmineno slozenim vratne kauce;  
 **Pozn.:** system umozni tisk smluv (prip. jinych casto tisknutych dokumentu) z predpripravenych sablon.
 
